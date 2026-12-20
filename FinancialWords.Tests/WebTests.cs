@@ -24,7 +24,7 @@ public sealed class WebTests : IClassFixture<FinancialWordsFactory>
         var page = await client.GetStringAsync("/");
         Assert.Contains("id=\"conversion\"", page);
         Assert.Contains("src=\"/converter.js?v=4\"", page);
-        Assert.Contains("href=\"/app.css?v=3\"", page);
+        Assert.Contains("href=\"/app.css?v=4\"", page);
         var module = await client.GetStringAsync("/converter.js");
         Assert.Contains("api/v1/", module);
         var css = await client.GetStringAsync("/app.css");
@@ -101,6 +101,7 @@ public sealed class FinancialWordsFactory : WebApplicationFactory<Program>
         builder.ConfigureServices(services => services.AddDataProtection().UseEphemeralDataProtectionProvider());
     }
 }
+
 
 
 

@@ -126,3 +126,12 @@ button:disabled { opacity: .65; cursor: wait; }
     :root[data-theme] { background: #FFFFFF; color-scheme: light; }
     .cheque { background: #FFFFFF; }
 }
+
+@media (max-width: 42rem) {
+    button, select, input:not([type="checkbox"]) { min-block-size: 44px; }
+}
+
+@media (max-width: 25rem) {
+    .form-actions { flex-direction: column; }
+    .form-actions .primary { flex: none; }
+}
