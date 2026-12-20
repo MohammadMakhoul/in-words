@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FinancialWords.Checks/FinancialWords.Checks.csproj" />
+  <Project Path="FinancialWords.Core/FinancialWords.Core.csproj" />
+  <Project Path="FinancialWords.Tests/FinancialWords.Tests.csproj" />
+  <Project Path="FinancialWords.Web/FinancialWords.Web.csproj" />
+</Solution>

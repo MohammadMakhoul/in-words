@@ -1,0 +1,90 @@
+@page "/"
+@using FinancialWords.Core
+
+<PageTitle>بالحروف</PageTitle>
+
+<main class="workspace">
+    <header class="top">
+        <a class="brand" href="/"><span data-i18n="brand">بالحروف</span></a>
+        <div class="header-actions">
+            <button type="button" id="theme"><span data-i18n="dark">الوضع الداكن</span></button>
+            <button type="button" id="ui-language" lang="en" aria-label="Switch app language to English">English</button>
+        </div>
+    </header>
+
+    <h1><span data-i18n="heading">حوّل المبالغ إلى كلمات وتحقّق من تطابقها</span></h1>
+
+    <div class="modes" aria-label="عملية التحويل">
+        <button type="button" data-mode="format" aria-pressed="true"><span data-i18n="format">رقم إلى نص</span></button>
+        <button type="button" data-mode="parse" aria-pressed="false"><span data-i18n="parse">نص إلى رقم</span></button>
+        <button type="button" data-mode="compare" aria-pressed="false"><span data-i18n="compare">التحقق من التطابق</span></button>
+    </div>
+
+    <div class="panels">
+        <form class="panel" id="conversion">
+            <div class="fields">
+                <label><span data-i18n="language">لغة التفقيط</span>
+                    <select id="language">
+                        <option value="ar">العربية</option>
+                        <option value="en">English (US)</option>
+                        <option value="fr">Français</option>
+                        <option value="es">Español</option>
+                    </select>
+                </label>
+                <label><span data-i18n="currency">العملة</span>
+                    <select id="currency">
+                        @foreach (var currency in AmountFormatter.CurrencyOptions)
+                        {
+                            <option value="@currency.Code" data-precision="@currency.FractionDigits">@currency.Label (@currency.Code)</option>
+                        }
+                    </select>
+                </label>
+            </div>
+            <label id="amount-field"><span data-i18n="amount">المبلغ بالأرقام</span>
+                <input id="amount" dir="ltr" inputmode="decimal" placeholder="125.500" maxlength="64" aria-describedby="precision" required />
+                <small class="muted" id="precision">حتى 3 خانات عشرية</small>
+            </label>
+            <label id="words-field" hidden><span data-i18n="words">المبلغ بالحروف</span>
+                <textarea id="words" rows="4" maxlength="1024"></textarea>
+            </label>
+            <label class="check" id="formal-field"><input type="checkbox" id="formal" /> <span data-i18n="formal">صياغة رسمية</span></label>
+            <div class="form-actions">
+                <button class="primary" type="submit" id="submit"><span data-i18n="submit">حوّل المبلغ</span></button>
+                <button type="button" id="example" hidden><span data-i18n="example">جرّب مثالًا</span></button>
+            </div>
+        </form>
+
+        <section class="panel result" aria-live="polite">
+            <h2><span data-i18n="result">النتيجة</span></h2>
+            <p class="muted" id="placeholder"><span data-i18n="placeholder">بتظهر النتيجة هون بعد إدخال المبلغ.</span></p>
+            <p class="problem" id="problem" hidden></p>
+            <p class="status" id="status" hidden></p>
+            <div id="comparison" class="comparison" hidden>
+                <dl>
+                    <div><dt data-i18n="entered">المبلغ المدخل</dt><dd><bdi id="entered-amount"></bdi></dd></div>
+                    <div><dt data-i18n="parsed">المبلغ المستخرج من النص</dt><dd><bdi id="parsed-amount"></bdi></dd></div>
+                </dl>
+                <p id="difference" hidden></p>
+            </div>
+            <p class="muted" id="expected-label" hidden><span data-i18n="expected">صياغة المبلغ المُدخل بالأرقام</span></p>
+            <p class="converted" id="result" hidden></p>
+            <div class="actions" id="result-actions" hidden>
+                <button type="button" id="copy" class="copy-result"><span data-i18n="copy">نسخ النتيجة</span></button>
+                <button type="button" id="show-cheque" hidden><span data-i18n="preview">معاينة شيك</span></button>
+            </div>
+        </section>
+    </div>
+
+    <section class="cheque" id="cheque" aria-label="معاينة شيك" hidden>
+        <div class="cheque-heading"><h2 data-i18n="preview">معاينة شيك</h2><span data-i18n="sample">نموذج تجريبي</span></div>
+        <p><span data-i18n="chequeAmount">المبلغ</span> <bdi id="cheque-amount"></bdi></p>
+        <p id="cheque-words"></p>
+        <div class="actions"><button type="button" id="print"><span data-i18n="print">طباعة أو حفظ PDF</span></button></div>
+    </section>
+    <footer class="footer"><a class="api" href="/openapi/v1.json" data-i18n="api">توثيق API</a></footer>
+</main>
+
+
+
+
+

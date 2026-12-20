@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: in-words
+    runtime: docker
+    plan: free
+    healthCheckPath: /

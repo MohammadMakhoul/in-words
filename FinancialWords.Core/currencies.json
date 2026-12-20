@@ -1,0 +1,422 @@
+{
+  "JOD": {
+    "fractionDigits": 3,
+    "major": [
+      "Jordanian dinar",
+      "Jordanian dinars"
+    ],
+    "minor": [
+      "fils",
+      "fils"
+    ],
+    "arabicMajor": {
+      "singular": "دينار",
+      "dual": "ديناران",
+      "plural": "دنانير",
+      "accusative": "دينارًا",
+      "feminine": false
+    },
+    "arabicMinor": {
+      "singular": "فلس",
+      "dual": "فلسان",
+      "plural": "فلوس",
+      "accusative": "فلسًا",
+      "feminine": false
+    },
+    "label": "دينار أردني",
+    "frenchMajor": [
+      "dinar jordanien",
+      "dinars jordaniens"
+    ],
+    "frenchMinor": [
+      "fils",
+      "fils"
+    ],
+    "spanishMajor": [
+      "dinar jordano",
+      "dinares jordanos"
+    ],
+    "spanishMinor": [
+      "fil",
+      "fils"
+    ]
+  },
+  "USD": {
+    "fractionDigits": 2,
+    "major": [
+      "US dollar",
+      "US dollars"
+    ],
+    "minor": [
+      "cent",
+      "cents"
+    ],
+    "arabicMajor": {
+      "singular": "دولار",
+      "dual": "دولاران",
+      "plural": "دولارات",
+      "accusative": "دولارًا",
+      "feminine": false
+    },
+    "arabicMinor": {
+      "singular": "سنت",
+      "dual": "سنتان",
+      "plural": "سنتات",
+      "accusative": "سنتًا",
+      "feminine": false
+    },
+    "label": "دولار أمريكي",
+    "frenchMajor": [
+      "dollar américain",
+      "dollars américains"
+    ],
+    "frenchMinor": [
+      "cent",
+      "cents"
+    ],
+    "spanishMajor": [
+      "dólar estadounidense",
+      "dólares estadounidenses"
+    ],
+    "spanishMinor": [
+      "centavo",
+      "centavos"
+    ]
+  },
+  "SAR": {
+    "fractionDigits": 2,
+    "major": [
+      "Saudi riyal",
+      "Saudi riyals"
+    ],
+    "minor": [
+      "halala",
+      "halalas"
+    ],
+    "arabicMajor": {
+      "singular": "ريال",
+      "dual": "ريالان",
+      "plural": "ريالات",
+      "accusative": "ريالًا",
+      "feminine": false
+    },
+    "arabicMinor": {
+      "singular": "هللة",
+      "dual": "هللتان",
+      "plural": "هللات",
+      "accusative": "هللةً",
+      "feminine": true
+    },
+    "label": "ريال سعودي",
+    "frenchMajor": [
+      "riyal saoudien",
+      "riyals saoudiens"
+    ],
+    "frenchMinor": [
+      "halala",
+      "halalas"
+    ],
+    "spanishMajor": [
+      "rial saudí",
+      "riales saudíes"
+    ],
+    "spanishMinor": [
+      "halala",
+      "halalas"
+    ]
+  },
+  "EUR": {
+    "fractionDigits": 2,
+    "major": [
+      "euro",
+      "euros"
+    ],
+    "minor": [
+      "cent",
+      "cents"
+    ],
+    "arabicMajor": {
+      "singular": "يورو",
+      "dual": "يوروان",
+      "plural": "يوروهات",
+      "accusative": "يورو",
+      "feminine": false
+    },
+    "arabicMinor": {
+      "singular": "سنت",
+      "dual": "سنتان",
+      "plural": "سنتات",
+      "accusative": "سنتًا",
+      "feminine": false
+    },
+    "label": "يورو",
+    "frenchMajor": [
+      "euro",
+      "euros"
+    ],
+    "frenchMinor": [
+      "centime",
+      "centimes"
+    ],
+    "spanishMajor": [
+      "euro",
+      "euros"
+    ],
+    "spanishMinor": [
+      "céntimo",
+      "céntimos"
+    ]
+  },
+  "AED": {
+    "fractionDigits": 2,
+    "major": [
+      "UAE dirham",
+      "UAE dirhams"
+    ],
+    "minor": [
+      "fils",
+      "fils"
+    ],
+    "arabicMajor": {
+      "singular": "درهم",
+      "dual": "درهمان",
+      "plural": "دراهم",
+      "accusative": "درهمًا",
+      "feminine": false
+    },
+    "arabicMinor": {
+      "singular": "فلس",
+      "dual": "فلسان",
+      "plural": "فلوس",
+      "accusative": "فلسًا",
+      "feminine": false
+    },
+    "label": "درهم إماراتي",
+    "frenchMajor": [
+      "dirham émirati",
+      "dirhams émiratis"
+    ],
+    "frenchMinor": [
+      "fils",
+      "fils"
+    ],
+    "spanishMajor": [
+      "dírham emiratí",
+      "dírhams emiratíes"
+    ],
+    "spanishMinor": [
+      "fil",
+      "fils"
+    ]
+  },
+  "KWD": {
+    "fractionDigits": 3,
+    "major": [
+      "Kuwaiti dinar",
+      "Kuwaiti dinars"
+    ],
+    "minor": [
+      "fils",
+      "fils"
+    ],
+    "arabicMajor": {
+      "singular": "دينار",
+      "dual": "ديناران",
+      "plural": "دنانير",
+      "accusative": "دينارًا",
+      "feminine": false
+    },
+    "arabicMinor": {
+      "singular": "فلس",
+      "dual": "فلسان",
+      "plural": "فلوس",
+      "accusative": "فلسًا",
+      "feminine": false
+    },
+    "label": "دينار كويتي",
+    "frenchMajor": [
+      "dinar koweïtien",
+      "dinars koweïtiens"
+    ],
+    "frenchMinor": [
+      "fils",
+      "fils"
+    ],
+    "spanishMajor": [
+      "dinar kuwaití",
+      "dinares kuwaitíes"
+    ],
+    "spanishMinor": [
+      "fil",
+      "fils"
+    ]
+  },
+  "BHD": {
+    "fractionDigits": 3,
+    "major": [
+      "Bahraini dinar",
+      "Bahraini dinars"
+    ],
+    "minor": [
+      "fils",
+      "fils"
+    ],
+    "arabicMajor": {
+      "singular": "دينار",
+      "dual": "ديناران",
+      "plural": "دنانير",
+      "accusative": "دينارًا",
+      "feminine": false
+    },
+    "arabicMinor": {
+      "singular": "فلس",
+      "dual": "فلسان",
+      "plural": "فلوس",
+      "accusative": "فلسًا",
+      "feminine": false
+    },
+    "label": "دينار بحريني",
+    "frenchMajor": [
+      "dinar bahreïni",
+      "dinars bahreïnis"
+    ],
+    "frenchMinor": [
+      "fils",
+      "fils"
+    ],
+    "spanishMajor": [
+      "dinar bareiní",
+      "dinares bareiníes"
+    ],
+    "spanishMinor": [
+      "fil",
+      "fils"
+    ]
+  },
+  "OMR": {
+    "fractionDigits": 3,
+    "major": [
+      "Omani rial",
+      "Omani rials"
+    ],
+    "minor": [
+      "baisa",
+      "baisa"
+    ],
+    "arabicMajor": {
+      "singular": "ريال",
+      "dual": "ريالان",
+      "plural": "ريالات",
+      "accusative": "ريالًا",
+      "feminine": false
+    },
+    "arabicMinor": {
+      "singular": "بيسة",
+      "dual": "بيستان",
+      "plural": "بيسات",
+      "accusative": "بيسةً",
+      "feminine": true
+    },
+    "label": "ريال عُماني",
+    "frenchMajor": [
+      "rial omanais",
+      "rials omanais"
+    ],
+    "frenchMinor": [
+      "baïsa",
+      "baïsas"
+    ],
+    "spanishMajor": [
+      "rial omaní",
+      "riales omaníes"
+    ],
+    "spanishMinor": [
+      "baisa",
+      "baisas"
+    ]
+  },
+  "QAR": {
+    "fractionDigits": 2,
+    "major": [
+      "Qatari riyal",
+      "Qatari riyals"
+    ],
+    "minor": [
+      "dirham",
+      "dirhams"
+    ],
+    "arabicMajor": {
+      "singular": "ريال",
+      "dual": "ريالان",
+      "plural": "ريالات",
+      "accusative": "ريالًا",
+      "feminine": false
+    },
+    "arabicMinor": {
+      "singular": "درهم",
+      "dual": "درهمان",
+      "plural": "دراهم",
+      "accusative": "درهمًا",
+      "feminine": false
+    },
+    "label": "ريال قطري",
+    "frenchMajor": [
+      "riyal qatari",
+      "riyals qataris"
+    ],
+    "frenchMinor": [
+      "dirham",
+      "dirhams"
+    ],
+    "spanishMajor": [
+      "rial catarí",
+      "riales cataríes"
+    ],
+    "spanishMinor": [
+      "dírham",
+      "dírhams"
+    ]
+  },
+  "JPY": {
+    "fractionDigits": 0,
+    "major": [
+      "Japanese yen",
+      "Japanese yen"
+    ],
+    "minor": [
+      "",
+      ""
+    ],
+    "arabicMajor": {
+      "singular": "ين",
+      "dual": "ينان",
+      "plural": "ينات",
+      "accusative": "ينًا",
+      "feminine": false
+    },
+    "arabicMinor": {
+      "singular": "",
+      "dual": " ",
+      "plural": " ",
+      "accusative": " ",
+      "feminine": false
+    },
+    "label": "ين ياباني",
+    "frenchMajor": [
+      "yen japonais",
+      "yens japonais"
+    ],
+    "frenchMinor": [
+      "",
+      ""
+    ],
+    "spanishMajor": [
+      "yen japonés",
+      "yenes japoneses"
+    ],
+    "spanishMinor": [
+      "",
+      ""
+    ]
+  }
+}
