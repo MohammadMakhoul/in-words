@@ -2,6 +2,8 @@
 
 **In Words — Multilingual Amount Conversion and Verification**
 
+[جرّب بالحروف | Try In Words](https://in-words.onrender.com/)
+
 محرك تفقيط مالي وواجهة Blazor وواجهة REST على .NET 10. يدعم العربية والإنجليزية الأمريكية والفرنسية والإسبانية، وعملات JOD وUSD وSAR وEUR وAED وKWD وBHD وOMR وQAR وJPY.
 
 ## صور من التطبيق
